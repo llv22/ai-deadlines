@@ -636,8 +636,8 @@
   year: 2027
   id: siggraph27
   link: https://s2027.siggraph.org/
-  deadline: 'TBA (~Jan 2027)'
-  abstract_deadline: ''
+  deadline: '2027-01-28 23:59:59'
+  abstract_deadline: '2027-01-21 23:59:59'
   timezone: UTC
   place: Anaheim, USA
   date: August 8-12, 2027
@@ -645,7 +645,7 @@
   end: 2027-08-12
   hindex: 100
   sub: CG
-  note: 'Deadline not yet announced; estimate based on past editions. Dates and venue from <a href="https://x.com/siggraph/status/2080465516708123061">ACM SIGGRAPH</a>'
+  note: 'Technical papers: submission form and conflicts due Jan 21, paper deadline Jan 28, upload deadline Jan 29, 2027 (timezone not stated on the site). Source: <a href="https://s2027.siggraph.org/">SIGGRAPH 2027</a>'
 
 - title: RecSys
   year: 2026
@@ -4496,22 +4496,22 @@
   id: rlc27
   full_name: Reinforcement Learning Conference
   link: https://rl-conference.cc/
-  deadline: 'TBA (~Mar 2027)'
+  deadline: 'TBA (via RLJ, by May 2027)'
   abstract_deadline: ''
   timezone: UTC-12
-  place: Brown University, USA and Odense, Denmark
-  date: August 2027
-  start: ''
-  end: ''
+  place: Providence, USA and Nyborg, Denmark
+  date: August 2-6 and August 22-25, 2027
+  start: 2027-08-02
+  end: 2027-08-25
   sub: ML
-  note: 'Held at two sites in 2027 (Brown in early August, Odense with EWRL in late August). Deadline not yet announced; RLC 2026 was due Mar 5. More info <a href="https://rl-conference.cc/">here</a>'
+  note: 'No separate RLC call for papers in 2027: papers go through the Reinforcement Learning Journal, and must be accepted by RLJ by May 1 to present. Two sites: Brown University, Providence (Aug 2-6) and Nyborg with EWRL (Aug 22-25). Source: <a href="https://rl-conference.cc/2027/index.html">RLC 2027</a>'
 
 - title: RO-MAN
   year: 2027
   id: roman27
   full_name: IEEE International Conference on Robot and Human Interactive Communication
-  link: https://attend.ieee.org/ro-man-2027/
-  deadline: 'TBA (~Mar 2027)'
+  link: https://ro-man2027.ca/
+  deadline: '2027-03-05 23:59:59'
   abstract_deadline: ''
   timezone: UTC-12
   place: Waterloo, Ontario, Canada
@@ -4519,7 +4519,7 @@
   start: 2027-08-23
   end: 2027-08-27
   sub: RO
-  note: 'Deadline not yet announced; estimate based on past editions. More info <a href="https://attend.ieee.org/ro-man-2027/">here</a>'
+  note: 'Regular and special session papers due Mar 5, 2027 (timezone not stated; AoE assumed). Notification May 7. Hybrid. Source: <a href="https://ro-man2027.ca/">RO-MAN 2027</a>'
 
 - title: UbiComp/ISWC
   year: 2027
