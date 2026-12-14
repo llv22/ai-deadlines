@@ -1070,16 +1070,16 @@
   year: 2027
   id: kdd27
   link: https://kdd2027.kdd.org/
-  deadline: 'TBA (~Feb 2027, cycle 2)'
-  abstract_deadline: 'TBA'
+  deadline: '2027-01-25 23:59:59'
+  abstract_deadline: '2027-01-18 23:59:59'
   timezone: UTC-12
   place: San Jose, California, USA
-  date: August 2027
+  date: August 1-5, 2027
   start: 2027-08-01
   end: 2027-08-05
   hindex: 156
   sub: DM
-  note: 'Two submission cycles. Cycle 1 (abstract Jul 19, paper Jul 26, 2026) has passed; February cycle dates TBA. More info <a href="https://kdd2027.kdd.org/research-track-call-for-papers/">here</a>'
+  note: 'Two submission cycles. Cycle 1 (abstract Jul 19, paper Jul 26, 2026) has passed; Cycle 2: abstract Jan 18, paper Jan 25, 2027 (AoE); notification May 3. Source: <a href="https://kdd2027.kdd.org/research-track-call-for-papers/">KDD 2027 research track CFP</a>'
 
 - title: IJCAI
   year: 2027
@@ -1491,9 +1491,9 @@
   abstract_deadline: 'TBA'
   timezone: UTC-12
   place: Hong Kong Convention and Exhibition Centre, Hong Kong
-  date: October 2-8, 2027
-  start: 2027-10-02
-  end: 2027-10-08
+  date: October 3-7, 2027
+  start: 2027-10-03
+  end: 2027-10-07
   hindex: 298
   sub: CV
   note: 'Submission deadlines not yet published on the official site. Biennial conference (odd years). Check <a href="https://iccv.thecvf.com/Conferences/2027/Dates">here</a> for updates'
