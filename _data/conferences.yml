@@ -1147,17 +1147,17 @@
   year: 2027
   id: uai27
   full_name: Conference on Uncertainty in Artificial Intelligence
-  link: https://www.auai.org/
-  deadline: 'TBA (~Feb 2027)'
+  link: https://www.auai.org/uai2027/
+  deadline: '2027-02-26 23:59:59'
   abstract_deadline: ''
   timezone: UTC-12
-  place: TBA
-  date: August 2027
-  start: 2027-08-01
-  end: 2027-08-05
+  place: The Carlu, Toronto, Canada
+  date: August 16-20, 2027
+  start: 2027-08-16
+  end: 2027-08-20
   hindex: 33
   sub: ML
-  note: 'Check <a href="https://www.auai.org/">here</a> for updates'
+  note: 'Paper deadline Feb 26, 2027 (AoE); submission opens Jan 25. Tutorials Aug 16, main conference Aug 17-19, workshops Aug 20. Source: <a href="https://www.auai.org/uai2027/important_dates">UAI 2027 important dates</a>'
 
 - title: COLM
   year: 2027
